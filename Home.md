@@ -7,7 +7,7 @@ Methods:
 `encrypt(string $string, string $key)`
 ### params
 **string** $string - string to be encrypted
-**string** $key - key to string will be encrypted with. You will need it to decrypt encrypted string/file. If **key** is path to file and the file exists it will use content of it so you will need that file
+**string** $key - key to string will be encrypted with. You will need it to decrypt encrypted string/file. If key is path to file and the file exists it will use content of it so you will need that file
 ### return
 **string** encrypted string
 
